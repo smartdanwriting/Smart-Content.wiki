@@ -1,5 +1,3 @@
-5 Key Issues to Consider Before Publishing Content on a Law Firm’s Website
-
 Writing content for law firm websites is unique in many respects. Not only do law firms need to communicate their professionalism and expertise through their online content, but they must also comply with their state bar associations’ Rules of Professional Conduct (RPC). As a result, not only can poorly written or inaccurate content make a law firm look ill-equipped to serve the clients it wants to represent, but it can potentially get the law firm into trouble as well.
 
 With this in mind, there are several important issues to consider before publishing new pages or articles on a law firm’s website. Here are five examples of issues that require careful consideration when writing[ legal website content](https://smartcontentwriting.com/legal-content-writing/):
