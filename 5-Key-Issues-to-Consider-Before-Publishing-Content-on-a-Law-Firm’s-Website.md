@@ -12,7 +12,7 @@ Notably, this type of change also creates a challenge for inexperienced content 
 
 Key Issue #2: Does the Content Comply with the Relevant Rules of Professional Conduct?
 
-This dovetails into our second key issue: Compliance with the Rules of Professional Conduct. All state bar associates have adopted Rules of Professional Conduct—many of which closely resemble the American Bar Association’s[ Model Rules](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/model_rules_of_professional_conduct_table_of_contents/). These rules restrict what law firms can say on their websites—and if law firms violate the rules, they can face reprimands and other consequences. This is true even if their violations are the result of relying on a “professional” content writer who didn’t understand what was (and wasn’t) allowed.
+This dovetails into our second key issue: Compliance with the Rules of Professional Conduct. All state bar associates have adopted Rules of Professional Conduct—many of which closely resemble the American Bar Association’s [Model Rules](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/model_rules_of_professional_conduct_table_of_contents/). These rules restrict what law firms can say on their websites—and if law firms violate the rules, they can face reprimands and other consequences. This is true even if their violations are the result of relying on a “professional” content writer who didn’t understand what was (and wasn’t) allowed.
 
 Key Issue #3: Does the Content Speak to the Law Firm’s Intended Audience?
 
@@ -24,7 +24,7 @@ Conversely, if a law firm caters to corporate executives and in-house lawyers wh
 
 Key Issue #4: Is the Content Compliant with Google’s “People-First” Guidelines
 
-Organic search engine optimization (SEO) is critical for law firms that are seeking to attract new clients online. When writing with the goal of increasing search rankings, content writers must follow Google’s[ new “people-first” guidelines](https://developers.google.com/search/docs/fundamentals/creating-helpful-content).
+Organic search engine optimization (SEO) is critical for law firms that are seeking to attract new clients online. When writing with the goal of increasing search rankings, content writers must follow Google’s [new “people-first” guidelines](https://developers.google.com/search/docs/fundamentals/creating-helpful-content).
 
 Among other things, this means that law firm website content should “demonstrate[] aspects of experience, expertise, authoritativeness, and trustworthiness, or what [Google] call[s] E-E-A-T.” This is particularly important for law firms—and it also means that in-depth and well-written law firm website content can be particularly effective.
 
